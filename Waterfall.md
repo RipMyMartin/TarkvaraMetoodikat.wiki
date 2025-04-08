@@ -35,5 +35,4 @@ Kõige olulisem puudus on võimetus midagi muuta, kui arendusprotsess on juba al
     Kogu projekti edu kriitiline sõltuvus disaini ja dokumentatsiooni arendamise kvaliteedist.
     Testimine toimub lõpus. Kui avastatakse fataalseid vigu, tehakse kõik uuesti algusest peale.
     Arendusprotsessi liigne bürokraatlikuks muutmine. Sageli tõusevad tarkvara kvaliteedi ja kliendi rahulolu asemel esiplaanile sellised parameetrid nagu tööjõukulud, töömahukus ja muud asjad, mis ei ole toote kvaliteediga seotud.
-
-    Improvisatsiooniks ei ole ruumi. Kui ühel täitjatest on idee toote parandamiseks, ei ole seda võimalik realiseerid
+Improvisatsiooniks ei ole ruumi. Kui ühel täitjatest on idee toote parandamiseks, ei ole seda võimalik realiseerid
