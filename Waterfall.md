@@ -1,49 +1,39 @@
 Waterfall
-## Что такое методология Waterfall
-Waterfall, или каскадная, «водопадная» модель разработки ПО — это одна из методологий, которую применяют при [управлении проектами](https://kokoc.com/blog/upravlenie-proektami-chto-eto).
+## What is Waterfall Methodology
+Waterfall ehk tarkvaraarenduse kaskaadiline „veejooksu“ mudel on üks [projektijuhtimises](https://kokoc.com/blog/upravlenie-proektami-chto-eto) kasutatavatest metoodikatest.
 
-Каскадная модель основана на последовательном выполнении этапов разработки. При этом не возврат на предыдущие этапы, не перескакивание с этапа на этап не допускаются.
-
-В стандартном случае (и в подходе, описанном У. Ройсом) этапов семь:
-
-    Формулировка требований к задаче.
-    Проектирование.
-    Реализация. Обычно это непосредственно программирование и написание кода.
-    Воплощение — объединение различных частей продукта в одно целое.
-    [Тестирование](https://kokoc.com/blog/kto-takoj-testirovshchik).
-    Установка.
-    Поддержка.
+Kaskadimudel põhineb arendusetappide järjestikulisel täitmisel. Sellisel juhul ei ole eelmiste etappide juurde tagasi pöördumine või etappide vahel hüppamine lubatud.
 
 ![1](https://github.com/user-attachments/assets/20fc5399-041a-44f4-9166-92bb5de338f7)
 
-В других версиях методологии этапов может быть больше или меньше. Например, первым может идти формирование идеи продукта и только за тем — формулировка требований к нему. А после тестирования почти всегда идет устранение выявленных недочетов. И так далее, но самое важное — следующий этап начинается только тогда, когда успешно закончен предыдущий.
+Metoodika teistes versioonides võib olla rohkem või vähem etappe. Näiteks võib esimene etapp olla tooteidee kujundamine ja alles seejärel selle suhtes nõuete sõnastamine. Ja testimisele järgneb peaaegu alati tuvastatud puuduste kõrvaldamine. Ja nii edasi, kuid kõige olulisem on see, et järgmine etapp algab alles siis, kui eelmine etapp on edukalt lõpetatud.
 
-Особенности водопадной модели разработки
+Veejooksu arengumudeli omadused
 
-Главная, в отличие от других методологий, особенность Waterfall — в ней отсутствует какая-либо гибкость. У тех же Agile или Scrum этапы могут идти параллельно, возможны почти любые изменение и возвраты на предыдущие ступени. Например, устанавливаться и тестироваться могут части продукта задолго до того, как начнет вырисовываться общая картина. ПО может «допиливаться» и переделываться по ходу.
+Erinevalt teistest metoodikatest on Waterfall'i peamine omadus see, et tal puudub igasugune paindlikkus. Agile'i või Scrumi puhul võivad etapid kulgeda paralleelselt ning peaaegu kõik muudatused ja tagasipöördumised eelmiste etappide juurde on võimalikud. Näiteks võib toote osi paigaldada ja testida juba ammu enne, kui tervikpilt hakkab välja kujunema. Tarkvara saab „timmida“ ja ümber kujundada selle käigus.
 
-Именно поэтому в каскадной модели одну из главных ролей занимает проектирование. При проектировании нужно учесть все возможные сценарии и исключить ошибки. Одна закрывающаяся ошибка способна пустить под откос весь проект: промежуточных [тестирований](https://kokoc.com/blog/a-b-testirovanie-chto-eto-takoe-etapy-i-instrumenty/) не предусмотрено, проверяется готовый продукт.
+Seetõttu on disainil üks peamisi rolle kaskaadimudelis. Projekteerimisel tuleb kaaluda kõiki võimalikke stsenaariume ja kõrvaldada vead. Üks sulgemisviga võib kogu projekti rööbastelt välja viia: vahepealset [testimist] ei ole (https://kokoc.com/blog/a-b-testirovanie-chto-eto-takoe-etapy-i-instrumenty/), testitakse valmis toode.
 
-Это как построить самолет: если конструктор с проектировщиком неправильно рассчитали прочность фюзеляжа, это выяснится только на испытаниях, когда борт взлетит и развалится в воздухе, если говорить предельно утрированно.
+See on nagu lennuki ehitamine: kui projekteerija ja planeerija on arvutanud rümba tugevuse valesti, siis selgub see alles katsetamise käigus, kui lennuk tõuseb õhku ja langeb õhus laiali, et seda kõige liialdatumalt väljendada.
 
-##  Как работает Waterfall
+##  Kuidas Waterfall töötab
 
-Определение требований. Технических (по сути — [составление ТЗ](https://kokoc.com/blog/tz-na-razrabotku-sajta-primer) для программистов), финансовых (определение бюджета) временных (сроки реализации проекта) и т. д. Грубо говоря, это должна быть такая-то игра, герой бегает и стреляет во врагов, бюджет миллион долларов, срок 24 месяца. Только более подробно.
-    Проектирование. На этом этапе все требования упаковываются в документацию. Для программистов это будет логика игры, дизайн героев и многое другое. Проектирование — один из самых длительных этапов разработки по каскадной модели. О цене ошибки мы уже говорили.
-    Реализация. Собственно, [написание кода](https://kokoc.com/blog/yazyk-programmirovaniya) по документации, разработанной на предыдущих этапах.
-    Воплощение — соединение частей программы в единое целое.
-    Тестирование: проверка готовой игры на предмет ошибок. Правильнее было бы назвать этот этап пуско-наладочным: все выявленные баги устраняются либо тестировщиками, либо программистами отдела тестирования. Никто ничего не отправляет на доработку: помним, что возврат на предыдущие этапы не предусмотрен.
-    Установка. В широком смысле — выпуск продукта на рынок и его инсталляция на устройства конечных пользователей (если речь о коробочной версии) либо доступ к облаку (если речь о предоставлении ПО по SaaS-модели).
-    Техническая поддержка. Сопровождение продукта в эксплуатации: [выпуск обновлений](https://kokoc.com/blog/redizajn-sajta), устранение ошибок и т. д.
+Nõuete määratlus. Tehnilised (sisuliselt - [TORi koostamine](https://kokoc.com/blog/tz-na-razrabotku-sajta-primer) programmeerijatele), rahalised (eelarve määratlemine), ajalised (projekti elluviimise tingimused) jne. Jämedalt öeldes peaks olema selline ja selline mäng, kangelane jookseb ja tulistab vaenlasi, eelarve miljon dollarit, ajakava 24 kuud. Ainult et täpsemalt.
+    Disain. Selles etapis pakitakse kõik nõuded dokumentatsiooni. Programmeerijate jaoks on see mänguloogika, kangelase disain ja muu. Projekteerimine on üks pikimaid arendusetappe kaskaadimudeli raames. Me rääkisime juba vigade maksumusest.
+    Rakendamine. Tegelikult [koodi kirjutamine](https://kokoc.com/blog/yazyk-programmirovaniya) vastavalt eelmistes etappides välja töötatud dokumentatsioonile.
+    Rakendamine: programmiosade ühendamine ühtseks tervikuks.
+    Testimine: valmis mängu kontrollimine vigade suhtes. Õigem oleks seda etappi nimetada kasutuselevõtu etapiks: kõik avastatud vead kõrvaldatakse kas testijate või testimisosakonna programmeerijate poolt. Keegi ei saada midagi ülevaatamiseks: pidage meeles, et eelmistesse etappidesse ei ole võimalik tagasi pöörduda.
+    Paigaldamine. Laiemas mõttes - toote turuleviimine ja selle paigaldamine lõppkasutajate seadmetesse (kui räägime karbiversioonist) või juurdepääs pilvele (kui räägime SaaS-mudelist).
+    Tehniline tugi. Toote hooldamine töös: [uuenduste avaldamine](https://kokoc.com/blog/redizajn-sajta), veaparandused jne.
+## Veepaiskumismudeli eelised ja puudused
 
-## Преимущества и недостатки водопадной модели
+Kõige olulisem puudus on võimetus midagi muuta, kui arendusprotsess on juba alanud. Kui klient tuleb poolel teel mõistusele ja otsustab tarkvarale [uut funktsionaalsust](https://kokoc.com/blog/update/) lisada, tuleb kõik uuesti teha. Paindlikkus on null.
+    See on pikk ja kallis, kui võrrelda seda agiilsete metoodikatega.
+    Üks toode - üks projekt. Arendust ei saa laiendada teisele tarkvarale. Puudub mitmekülgsus või võimalus kasutada projekti mallidena. Seega...
+...pikk ja kallis. Lihtne näide: ühe majaprojektiga saab ehitada ükskõik kui palju maju. Aga siin ei saa seda teha: üks programm - üks projekt, seega on see kallim ja pikem.
+    Vaja on palju töötajaid: arendajad, disainerid, [analüütikud](https://kokoc.com/blog/web/), [programmeerijad](https://kokoc.com/blog/python-razrabotchik-kto-eto/), [testijad](https://kokoc.com/blog/kto-takoj-testirovshchik/) jne.
+    Kogu projekti edu kriitiline sõltuvus disaini ja dokumentatsiooni arendamise kvaliteedist.
+    Testimine toimub lõpus. Kui avastatakse fataalseid vigu, tehakse kõik uuesti algusest peale.
+    Arendusprotsessi liigne bürokraatlikuks muutmine. Sageli tõusevad tarkvara kvaliteedi ja kliendi rahulolu asemel esiplaanile sellised parameetrid nagu tööjõukulud, töömahukus ja muud asjad, mis ei ole toote kvaliteediga seotud.
 
-Самый главный минус — невозможность ничего изменить, когда процесс разработки запущен. Если заказчик на полпути опомнился и решил добавить в ПО [новый функционал](https://kokoc.com/blog/update/), придется все далеть заново. Гибкости ноль.
-    Это долго и дорого, если сравнивать с гибкими методологиями.
-    Один продукт — один проект. Разработки нельзя распространить на другое ПО. Никакой универсальности или возможность использовать проект в качестве шаблона. Отсюда…
-    …долго и дорого. Простой пример: по одному проекту дома можно построить любое количество домов. А здесь так не выйдет: одна программа — один проект, поэтому дороже и дольше.
-    Нужно много персонала: разработчики, проектировщики, [аналитики](https://kokoc.com/blog/web/), [программисты](https://kokoc.com/blog/python-razrabotchik-kto-eto/), [тестировщики](https://kokoc.com/blog/kto-takoj-testirovshchik/) и так далее.
-    Критическая зависимость успеха всего проекта от качества проектирования и разработки документации.
-    Тестирование проводится в конце. Если выявлены фатальные ошибки, переделывается все с самого начала.
-    Излишняя бюрократизация процесса разработки. Часто на первый план, вместо качества ПО и удовлетворенности заказчика, выходят такие параметры, как трудозатраты, трудоемкость и другие вещи, не имеющие отношения к качеству продукта.
-    Нет места для импровизации. Если у кого-то из исполнителей возникла идея по улучшению продукта, реализовать ее не удастся.
+    Improvisatsiooniks ei ole ruumi. Kui ühel täitjatest on idee toote parandamiseks, ei ole seda võimalik realiseerid
