@@ -49,7 +49,7 @@ Example: Banking software needs full compliance from day one.
 
 ## 2. Incremental Model
 
-🔹 Definition (in your own words)
+ Definition (in your own words)
 
 The incremental model is a software development method where the system is built in small, independent parts (increments). Each part adds a piece of functionality until the full system is complete.
 
@@ -81,7 +81,7 @@ Each piece is fully functional and tested before moving on.
 
  Illustration: Incremental Build
 
-[Increment 1] ➡ [Increment 2] ➡ [Increment 3] ➡ [Final Product]
+[Increment 1] ➡ [Increment 2] → [Increment 3] ➡ [Final Product]
 
  Advantages
 
