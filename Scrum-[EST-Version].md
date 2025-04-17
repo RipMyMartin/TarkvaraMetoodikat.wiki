@@ -4,7 +4,7 @@
 
 ### 2. Scrum
 
-![Scrum Image](https://prod-files-secure.s3.us-west-2.amazonaws.com/6605c1bd-6614-4c73-a428-947ec2fe6a61/737c61b0-86fd-49ee-be11-d82428ae578f/image.png)
+![pilt](https://github.com/user-attachments/assets/05ce7c23-cb2c-4bfe-9e0b-def133863a97)
 
 **Mis on Scrum?**
 
@@ -36,7 +36,7 @@ Kuigi Scrum'i kasutatakse kõige sagedamini tarkvara arenduses, saab selle põhi
    - **Sprint bäglog (Sprint Backlog):** Ülesanded, mille meeskond valib igaks Sprint'iks täitmiseks.
    - **Lõpetatud iteratsioon (Increment):** Toote osa, mis on valminud Sprint'i lõpus ja on kasutamiseks valmis, mis vastab määratud "Valmis" määratlusele.
 
-![Scrum Process](https://prod-files-secure.s3.us-west-2.amazonaws.com/6605c1bd-6614-4c73-a428-947ec2fe6a61/50ac42ee-ef22-46da-9aa0-3b92c1b9d0f3/image.png)
+![what-is-scrum-process-copy-584532](https://github.com/user-attachments/assets/c99de1ae-ac0c-41ed-bb9a-d7115deafd96)
 
 ### Küsimus:
 
@@ -91,8 +91,6 @@ Millised järgmistest väidetest Scrum'i kohta on õiged?
 
 Ülesannete hindamine toimub kogu meeskonna või osa meeskonna poolt. Kõige tõhusam hindamismeetod on **planeerimise pokker**.
 
-[Vaata planeerimise pokkeri videot](https://www.youtube.com/watch?v=_jYiuYtrpp8&t=8s&ab_channel=Philip)
-
 ### Mis on planeerimise pokker?
 
 - Kollektiivne ülesannete töömahude hindamise meetod.
@@ -118,8 +116,6 @@ Millised järgmistest väidetest Scrum'i kohta on õiged?
 3. **Sprint'i ülevaatus (Sprint Review):** Sprint'i lõpus vaadatakse läbi tehtud töö, esitletakse huvirühmadele ja kogutakse tagasisidet.
 4. **Retrospektiiv (Sprint Retrospective):** Meeskond arutab, mis läks hästi ja mida saaks paremaks muuta, et järgmised Sprint'id oleksid veelgi tõhusamad.
 
-![Scrum Process](https://prod-files-secure.s3.us-west-2.amazonaws.com/6605c1bd-6614-4c73-a428-947ec2fe6a61/e682a9ed-2f90-4f78-9058-c907a05fb8d3/image.png)
-
 ### Scrum'i eelised ja paindlik lähenemine
 
 - **Eksperimentaalne õpe ja pidev täiustamine:** Scrum põhineb arusaamal, et meeskond ei tea kõike alguses ja areneb, õppides oma kogemustest.
@@ -144,7 +140,7 @@ Scrum toetab töötamist VUCA maailmas, pakkudes:
 
 ## Kokkuvõte
 
-![Scrum Conclusion](attachment:e3dc7932-ae94-46eb-a970-139b94f8d092:5f384ea5-d487-4a29-957d-6b2a7b408410.png)
+<img width="913" alt="scrum+team-3507825829" src="https://github.com/user-attachments/assets/62c592cc-1285-4548-84f4-ab05434c9c52" />
 
 ## Praktikaline osa
 
