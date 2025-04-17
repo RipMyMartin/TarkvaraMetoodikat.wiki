@@ -1,8 +1,8 @@
 ## 1. Iterative Model
-🔹 Definition (in your own words)
+ Definition (in your own words)
 
 The iterative model is a development approach where the system is built and improved through repeated cycles (iterations). Each version is reviewed and refined based on user feedback and testing, allowing for constant improvement.
-🔸 Key Characteristics
+ Key Characteristics
 
 * Development is done in cycles or repetitions.
 
@@ -14,7 +14,7 @@ The iterative model is a development approach where the system is built and impr
 
 * Encourages experimentation and adjustments.
 
-📌 Example of an Iteration
+ Example of an Iteration
 
 Let’s say you're building a task management app:
 
@@ -28,7 +28,7 @@ Each iteration refines the previous version and adds value.
 
 [Plan] → [Design] → [Build] → [Test] → [Evaluate] → [Repeat]
 
-✅ Advantages
+ Advantages
 
 * Flexible to change: Easy to adjust direction after each iteration.
 
@@ -36,7 +36,7 @@ Each iteration refines the previous version and adds value.
 
 * Quick early results: You get a working prototype fast.
 
-⚠️ Disadvantages
+ Disadvantages
 
 * Incomplete early versions: Not suitable if a full product is required immediately.
 
@@ -53,7 +53,7 @@ Example: Banking software needs full compliance from day one.
 
 The incremental model is a software development method where the system is built in small, independent parts (increments). Each part adds a piece of functionality until the full system is complete.
 
-🔸 Main Stages
+ Main Stages
 
 * Requirements Analysis – Define all the features of the system.
 
@@ -65,7 +65,7 @@ The incremental model is a software development method where the system is built
 
 * Final Testing – Verify that the integrated system works as expected.
 
-📌 Example of Increments
+ Example of Increments
 
 Building an e-learning platform:
 
@@ -79,11 +79,11 @@ Building an e-learning platform:
 
 Each piece is fully functional and tested before moving on.
 
-🧱 Illustration: Incremental Build
+ Illustration: Incremental Build
 
 [Increment 1] ➡ [Increment 2] ➡ [Increment 3] ➡ [Final Product]
 
-✅ Advantages
+ Advantages
 
 * Early partial delivery: Useful parts of the system are available early.
 
@@ -93,7 +93,7 @@ Each piece is fully functional and tested before moving on.
 
 * Better customer satisfaction: Users get usable components faster.
 
-⚠️ Disadvantages
+ Disadvantages
 
 * Integration complexity: Merging modules can cause compatibility issues.
 
@@ -116,12 +116,12 @@ Each piece is fully functional and tested before moving on.
 | **Drawback Example**  | Early versions may lack critical parts       | Integration might be complex later on        |
 
 
-✅ Summary: Which Model is Better? (My Opinion)
+ Summary: Which Model is Better? (My Opinion)
 
 Both models are useful — it depends on the type of project.
 However, I prefer the Incremental Model, and here’s why:
 
-> 🔹 Why Incremental is better (for me):
+>  Why Incremental is better (for me):
 > It gives you working pieces of the software early, which is super helpful when you're working with stakeholders who want to see progress. You can also test and launch parts of the product without waiting for everything to be complete. It’s easier to manage risk, especially for modular systems like apps, websites, or platforms with clearly divided features.
 
 That said, for research-heavy or experimental projects, the Iterative Model might be better, especially if you're not sure what the final product should look like yet.
