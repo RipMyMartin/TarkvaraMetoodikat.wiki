@@ -4,25 +4,25 @@
 The iterative model is a development approach where the system is built and improved through repeated cycles (iterations). Each version is reviewed and refined based on user feedback and testing, allowing for constant improvement.
 🔸 Key Characteristics
 
-    Development is done in cycles or repetitions.
+* Development is done in cycles or repetitions.
 
-    Each iteration improves upon the previous version.
+* Each iteration improves upon the previous version.
 
-    Early versions are usable but may be incomplete.
+* Early versions are usable but may be incomplete.
 
-    User feedback is continuous and used for updates.
+* User feedback is continuous and used for updates.
 
-    Encourages experimentation and adjustments.
+* Encourages experimentation and adjustments.
 
 📌 Example of an Iteration
 
 Let’s say you're building a task management app:
 
-    Iteration 1: Create basic task creation and deletion.
+* Iteration 1: Create basic task creation and deletion.
 
-    Iteration 2: Add task categories and deadlines.
+* Iteration 2: Add task categories and deadlines.
 
-    Iteration 3: Implement notifications and collaboration features.
+* Iteration 3: Implement notifications and collaboration features.
 
 Each iteration refines the previous version and adds value.
 
@@ -30,19 +30,21 @@ Each iteration refines the previous version and adds value.
 
 ✅ Advantages
 
-    Flexible to change: Easy to adjust direction after each iteration.
+* Flexible to change: Easy to adjust direction after each iteration.
 
-    User-centered: Frequent feedback improves product alignment with needs.
+* User-centered: Frequent feedback improves product alignment with needs.
 
-    Quick early results: You get a working prototype fast.
+* Quick early results: You get a working prototype fast.
 
 ⚠️ Disadvantages
 
-    Incomplete early versions: Not suitable if a full product is required immediately.
+* Incomplete early versions: Not suitable if a full product is required immediately.
 
-        Example: Banking software needs full compliance from day one.
+> 
+***
+Example: Banking software needs full compliance from day one.
 
-    More planning required: Frequent cycles may increase project management overhead.
+* More planning required: Frequent cycles may increase project management overhead.
 
 
 ## 2. Incremental Model
@@ -53,27 +55,27 @@ The incremental model is a software development method where the system is built
 
 🔸 Main Stages
 
-    Requirements Analysis – Define all the features of the system.
+* Requirements Analysis – Define all the features of the system.
 
-    System Design – Plan the architecture and divide the system into modules.
+* System Design – Plan the architecture and divide the system into modules.
 
-    Increment Development – Develop and test each module separately.
+* Increment Development – Develop and test each module separately.
 
-    Integration – Gradually add each increment to the working system.
+* Integration – Gradually add each increment to the working system.
 
-    Final Testing – Verify that the integrated system works as expected.
+* Final Testing – Verify that the integrated system works as expected.
 
 📌 Example of Increments
 
 Building an e-learning platform:
 
-    Increment 1: User login and dashboard.
+* Increment 1: User login and dashboard.
 
-    Increment 2: Course catalog and enrollment.
+* Increment 2: Course catalog and enrollment.
 
-    Increment 3: Video streaming and quizzes.
+* Increment 3: Video streaming and quizzes.
 
-    Increment 4: Certification and progress tracking.
+* Increment 4: Certification and progress tracking.
 
 Each piece is fully functional and tested before moving on.
 
@@ -83,23 +85,23 @@ Each piece is fully functional and tested before moving on.
 
 ✅ Advantages
 
-    Early partial delivery: Useful parts of the system are available early.
+* Early partial delivery: Useful parts of the system are available early.
 
-    Lower initial risk: Problems are contained in smaller parts.
+* Lower initial risk: Problems are contained in smaller parts.
 
-    Easy testing: Each increment is tested separately.
+* Easy testing: Each increment is tested separately.
 
-    Better customer satisfaction: Users get usable components faster.
+* Better customer satisfaction: Users get usable components faster.
 
 ⚠️ Disadvantages
 
-    Integration complexity: Merging modules can cause compatibility issues.
+* Integration complexity: Merging modules can cause compatibility issues.
 
-        Example: Combining a new payment module with an old user system.
+> Example: Combining a new payment module with an old user system.
 
-    Design consistency: Risk of inconsistent UX/UI between increments.
+* Design consistency: Risk of inconsistent UX/UI between increments.
 
-    Not ideal for tightly coupled systems: Some systems can't be broken into independent parts.
+* Not ideal for tightly coupled systems: Some systems can't be broken into independent parts.
 
 ## 3. Comparison Table: Iterative vs Incremental
 
@@ -119,7 +121,7 @@ Each piece is fully functional and tested before moving on.
 Both models are useful — it depends on the type of project.
 However, I prefer the Incremental Model, and here’s why:
 
-    🔹 Why Incremental is better (for me):
-    It gives you working pieces of the software early, which is super helpful when you're working with stakeholders who want to see progress. You can also test and launch parts of the product without waiting for everything to be complete. It’s easier to manage risk, especially for modular systems like apps, websites, or platforms with clearly divided features.
+> 🔹 Why Incremental is better (for me):
+> It gives you working pieces of the software early, which is super helpful when you're working with stakeholders who want to see progress. You can also test and launch parts of the product without waiting for everything to be complete. It’s easier to manage risk, especially for modular systems like apps, websites, or platforms with clearly divided features.
 
 That said, for research-heavy or experimental projects, the Iterative Model might be better, especially if you're not sure what the final product should look like yet.
