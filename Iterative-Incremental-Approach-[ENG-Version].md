@@ -40,16 +40,16 @@ Iterative approach means a cyclic iteration of software development. In this met
 
 ### 
 
-## 🧪 **Task: Build a step-by-step "Mini Calculator" using the iterative method**.
+##  **Task: Build a step-by-step "Mini Calculator" using the iterative method**.
 
 ### ### **Iteration 1 - Simple addition**.
 
 - Write a program that asks the user for two numbers and returns their sum.
 - Show the result to the user.
 
-⏱️ **Time:** 10-15 min
+ **Time:** 10-15 min
 
-📋 **Testing:**
+ **Testing:**
 
 - Manually check different combinations:
     - 2 + 3 → 5
@@ -57,41 +57,41 @@ Iterative approach means a cyclic iteration of software development. In this met
     - 0 + 0 → 0
 - Are the results as expected?
 
-### 🔹 **Iteration 2 - More transactions**.
+###  **Iteration 2 - More transactions**.
 
 - Add subtraction, multiplication and division.
 - Create a menu of options (1. add, 2. subtract, 3. multiply, 4. divide).
 - Test that everything works.
 
-⏱️ **Time:** 10-15 min
+ **Time:** 10-15 min
 
-📋 **Testing:**
+ **Testing:**
 
 - Check at least 1 example for each type of operation.
 - Test division with integers and fractions.
 - Describe if any of the results were unexpected.
 
-### 🔹 **Iteration 3 - Input validation**.
+###  **Iteration 3 - Input validation**.
 
 - Verify that the user enters numbers.
 - Avoid dividing by zero (don't divide by 0).
 
-⏱️ **Time:** 10-15 min
+ **Time:** 10-15 min
 
-📋 **Testing:**
+ **Testing:**
 
 - Enter a letter or a blank value → the program must not run together.
 - Try to divide by zero → the program must give an error message.
 - Test if all the previous functions of the function still work (regressions test).
 
-### 🔹 **Iteration 4 - Logical addition**.
+###  **Iteration 4 - Logical addition**.
 
 - Add a function "Show previous result" or create a list of all calculations.
 - Possibility to display previous calculation or whole history.
 
-⏱️ **Time:** 10-15 min
+ **Time:** 10-15 min
 
-📋 **Testing:**
+ **Testing:**
 
 - Make several calculations in a row and see if the history is saved correctly.
 - Check if the "Show previous result" function returns the correct value.
@@ -159,13 +159,13 @@ An incremental process model means first creating a simple system based on a few
 - Each iteration is self-contained and may not transition smoothly to the next stage.
 - Fixing a fault in one component may require repeated fixes in other parts, which takes time and effort.
 
-## 🏥 **Practical Exercise - Hospital Patient Management System (Incremental Model)**
+##  **Practical Exercise - Hospital Patient Management System (Incremental Model)**
 
-### 🎯 **Objective:**
+###  **Objective:**
 
 To implement an **incremental process model** by creating a step-by-step command-line application that manages hospital data (patients, doctors, appointments). New functionality will be added in each version.
 
-### 🔄 **Increment 1 - Adding and viewing patients**.
+###  **Increment 1 - Adding and viewing patients**.
 
 **Functionality:**
 
@@ -173,11 +173,11 @@ To implement an **incremental process model** by creating a step-by-step command
     - Add a patient to the list (name, age).
     - View all patients.
 
-📌 *Note: The data will be stored in a simple list.
+ *Note: The data will be stored in a simple list.
 
-🎓 *Purpose: works independently, like a simple registration system.
+ *Purpose: works independently, like a simple registration system.
 
-### 🔄 **Increment 2 - Add and view doctors**.
+###  **Increment 2 - Add and view doctors**.
 
 **Functionality:**
 
@@ -185,11 +185,11 @@ To implement an **incremental process model** by creating a step-by-step command
     - Add a doctor (name, specialty).
     - View the list of doctors.
 
-📌 *Patient and doctor information is managed separately.
+ *Patient and doctor information is managed separately.
 
-🎓 *Objective:The system has been extended, but the previous part is still working.
+ *Objective:The system has been extended, but the previous part is still working.
 
-### 🔄 **Increment 3 - Appointment management**.
+###  **Increment 3 - Appointment management**.
 
 **Functionality.
 
@@ -197,18 +197,18 @@ To implement an **incremental process model** by creating a step-by-step command
     - Create an appointment by selecting a patient and a doctor.
     - View all appointments.
 
-📌 *Appointments link two previously created parts.
+ *Appointments link two previously created parts.
 
-🎓 *Purpose: Functions are linked, logic is more complex.
+ *Purpose: Functions are linked, logic is more complex.
 
-### 🔄 **Increment 4 - Export option (optional)**.
+###  **Increment 4 - Export option (optional)**.
 
 **Functionality.
 
 - Save all data to a .txt file.
 - Option to reload data from file.
 
-📌 *This section is suitable for extra work or for those who finish faster.
+ *This section is suitable for extra work or for those who finish faster.
 
 ### **Waterfall method:**
 
