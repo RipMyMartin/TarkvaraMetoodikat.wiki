@@ -1,4 +1,5 @@
 # **Iterative/Incremental Approach**
+![iterative-2885706869](https://github.com/user-attachments/assets/7e2a5204-a3f3-4b7b-b92c-1dd6dca58864)
 
 ### **Objective of the lesson:**
 
