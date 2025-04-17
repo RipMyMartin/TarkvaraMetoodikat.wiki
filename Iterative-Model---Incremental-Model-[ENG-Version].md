@@ -81,7 +81,7 @@ Each piece is fully functional and tested before moving on.
 
  Illustration: Incremental Build
 
-[Increment 1] ➡ [Increment 2] → [Increment 3] ➡ [Final Product]
+[Increment 1] → [Increment 2] → [Increment 3] → [Final Product]
 
  Advantages
 
