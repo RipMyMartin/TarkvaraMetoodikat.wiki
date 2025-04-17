@@ -1,5 +1,7 @@
 ## 1. Iterative Model
  Definition (in your own words)
+![Phases-of-the-Iterative-Model-1536x878-3969394863](https://github.com/user-attachments/assets/4aa75d22-7ba9-4f4b-b98f-8cef6e3dc818)
+
 
 The iterative model is a development approach where the system is built and improved through repeated cycles (iterations). Each version is reviewed and refined based on user feedback and testing, allowing for constant improvement.
  Key Characteristics
