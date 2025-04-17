@@ -1,5 +1,3 @@
-# **Iteratiivne mudel / Inkrementaalne mudel**
-
 ## **Iteratiivne mudel**
 
 ### **Definitsioon oma sõnadega**
