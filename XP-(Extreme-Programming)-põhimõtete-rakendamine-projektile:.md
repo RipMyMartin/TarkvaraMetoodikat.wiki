@@ -9,9 +9,7 @@ Lõime minimalistliku ja loogilise kasutajaliidese, kus kood on struktureeritud 
 * **Pidev integreerimine:** 
 Sidusime kõik komponendid, tagasime sündmuste kohese töötlemise ja tegime koodi alati testimiseks valmis.
 * **Paarisprogrammeering:** 
-Arutasime ühiselt projekti struktuuri, jagasime ülesanded – teie pakkusite välja kontseptsiooni, meie aitasime realiseerida.
-* **Refaktoreerimine:** 
-Organiseerisime koodi modulaarseks, korduvkasutasime funktsioone ning eraldasime stiilid loogikast.
+Arutasime ühiselt projekti struktuuri, jagasime ülesanded Seva vaatab ja muudab, Martin kirjutab ja annab ideid.
 * **Metafoor: Valisime:** 
 arusaadava uudisteportaali metafoori, muutsime liidese intuitiivseks ja funktsioonide ning muutujate nimed mõtestatuks.
 * **Kiire tagasiside:** 
