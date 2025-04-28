@@ -3,6 +3,8 @@
 
 * **Lihtne disain:** 
 Lõime minimalistliku ja loogilise kasutajaliidese, kus kood on struktureeritud selgelt ja lihtsalt, kasutades kergesti muudetavaid malle.
+![pilt](https://github.com/user-attachments/assets/02663458-35a3-4dc3-9631-9bee49a84f8f)
+
 * **Pidev integreerimine:** 
 Sidusime kõik komponendid, tagasime sündmuste kohese töötlemise ja tegime koodi alati testimiseks valmis.
 * **Paarisprogrammeering:** 
