@@ -1,5 +1,6 @@
 # XP (Extreme Programming) põhimõtete rakendamine projektile:
 
+## Töö tegid [Martin Sild](https://github.com/RipMyLoven) ja Seva [Vsevolod Tsarev](https://github.com/VsevolodTsarev2001)
 
 * **Lihtne disain:** 
 Lõime minimalistliku ja loogilise kasutajaliidese, kus kood on struktureeritud selgelt ja lihtsalt, kasutades kergesti muudetavaid malle.
@@ -17,3 +18,4 @@ arusaadava uudisteportaali metafoori, muutsime liidese intuitiivseks ja funktsio
 Kasutaja toimingud kajastuvad liideses kohe, lisasime nupu sisu kiireks värskendamiseks.
 * **Järk-järguline arendus:** 
 Lisandasime funktsionaalsuse samm-sammult – alates uudiste genereerimisest kuni kasutajate lisamisvõimalusteni.
+
